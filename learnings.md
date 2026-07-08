@@ -32,3 +32,13 @@ git reset --hard HEAD~1    # removes commit AND deletes the changes forever
 - git revert HEAD — safe undo for pushed commits
 - Rule: never reset pushed commits on shared branches
 - Rule: always revert what's already on GitHub
+
+## Day 8
+- Understood origin — the nickname for the remote GitHub repo
+- git fetch downloads changes without touching local files
+- git pull = fetch + merge in one step
+- git branch -r shows remote branches
+- git branch -a shows all local and remote branches
+- git branch -vv shows tracking relationships
+- git fetch --prune cleans up deleted remote branches
+- Real morning routine: fetch → log → pull → start work
