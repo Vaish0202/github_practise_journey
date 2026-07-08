@@ -10,3 +10,11 @@
 - Created .gitignore with patterns for secrets, logs, OS files
 - Verified git refuses to stage ignored files
 - Understood pattern syntax: *.log, logs/, .env*
+
+## Day 6
+- Used git log with flags: --oneline, --graph, --author, --since
+- Inspected specific commits with git show
+- Compared commits using git diff HEAD~1 HEAD
+- Used git blame to find who wrote every line
+- Filtered log by file and by commit message
+- Practiced the detective workflow for finding bugs in history
