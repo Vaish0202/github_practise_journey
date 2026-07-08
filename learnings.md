@@ -18,3 +18,17 @@
 - Used git blame to find who wrote every line
 - Filtered log by file and by commit message
 - Practiced the detective workflow for finding bugs in history
+
+##Day 7
+git reset --soft HEAD~1    # removes commit, keeps changes STAGED
+git reset --mixed HEAD~1   # removes commit, keeps changes UNSTAGED (default)
+git reset --hard HEAD~1    # removes commit AND deletes the changes forever 
+
+## Day 7
+- git restore <file> — undo unstaged changes
+- git restore --staged <file> — unstage a file
+- git reset --soft HEAD~1 — remove last commit, keep changes
+- git reset --hard HEAD~1 — remove commit AND changes (dangerous!)
+- git revert HEAD — safe undo for pushed commits
+- Rule: never reset pushed commits on shared branches
+- Rule: always revert what's already on GitHub
