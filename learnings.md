@@ -51,3 +51,11 @@ git reset --hard HEAD~1    # removes commit AND deletes the changes forever
 - Resolution steps: edit file → remove markers → git add → git commit
 - git merge --abort = safely cancel a conflict mid-way
 - Prevention: pull daily, short-lived branches, communicate with team
+
+## Day 10
+- Forked a real open source repo on GitHub
+- Learned the two-remote setup: origin (my fork) + upstream (original)
+- Made a real contribution to first-contributions repo
+- Opened a PR from my fork to the original repo
+- Synced fork with upstream: git fetch upstream → git merge upstream/main
+- Rule: always push to origin, never to upstream directly
