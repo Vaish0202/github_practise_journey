@@ -1,4 +1,4 @@
-# github_practise_journey
+# My 15-Day GitHub Journey — Version A
 
 **Name:** vaishnavi likhe   
 
