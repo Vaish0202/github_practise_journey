@@ -42,3 +42,12 @@ git reset --hard HEAD~1    # removes commit AND deletes the changes forever
 - git branch -vv shows tracking relationships
 - git fetch --prune cleans up deleted remote branches
 - Real morning routine: fetch → log → pull → start work
+
+## Day 9
+- Deliberately created merge conflicts to practice resolving them
+- <<<<<<< HEAD = current branch version
+- ======= = divider between versions
+- >>>>>>> branch = incoming branch version
+- Resolution steps: edit file → remove markers → git add → git commit
+- git merge --abort = safely cancel a conflict mid-way
+- Prevention: pull daily, short-lived branches, communicate with team
