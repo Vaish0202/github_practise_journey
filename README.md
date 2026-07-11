@@ -1,5 +1,4 @@
-# github_practise_journey
-
+# My 15-Day GitHub Journey — Version B
 **Name:** vaishnavi likhe   
 
 ## Why I'm learning Git
